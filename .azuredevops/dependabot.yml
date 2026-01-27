@@ -1,4 +1,4 @@
-version: 2
+version: 2https://jtcombs95.atlassian.net/jira/projects?page=1&sortKey=name&sortOrder=ASC&types=software%2Cbusiness
 
 # Disabling dependabot on Azure DevOps as this is a mirrored repo. Updates should go through github.
 enable-campaigned-updates: false
